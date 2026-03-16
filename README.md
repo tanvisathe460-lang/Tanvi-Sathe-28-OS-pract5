@@ -1,1 +1,0 @@
-# Tanvi-Sathe-28-OS-pract5
